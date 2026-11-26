@@ -23,7 +23,7 @@ phases:
       
       # Create the S3 bucket if it does not exist
       - |
-        BUCKET_NAME="lambda-rds-$REGION-$ENVIRONMENT-packaged-2086"
+        BUCKET_NAME="lambda-rds-$REGION-$ENVIRONMENT-packaged-2027"
         if ! aws s3api head-bucket --bucket $BUCKET_NAME 2>/dev/null; then
           echo "Bucket does not exist. Creating bucket: $BUCKET_NAME"
           aws s3 mb s3://$BUCKET_NAME
