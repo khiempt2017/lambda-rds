@@ -58,7 +58,7 @@ Globals:
   Api:
     OpenApiVersion: 3.0.1
   Function:
-    Runtime: nodejs22.x
+    Runtime: nodejs18.x
     MemorySize: 512
     Timeout: 300
     Tracing: Active
@@ -109,7 +109,7 @@ Resources:
       Description: Our managed service project leverages the Lambda layer to apply customized logic and analysis of high volume data
       ContentUri: dist/src-layers/
       CompatibleRuntimes:
-        - nodejs22.x
+        - nodejs18.x
       LicenseInfo: "MIT"
       RetentionPolicy: Retain
 
