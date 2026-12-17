@@ -10,7 +10,7 @@ import { APIGatewayProxyEvent, APIGatewayProxyResult } from 'aws-lambda';
 // No middleware: the response goes straight to API Gateway, so body must already be a string.
 async function handler(event: APIGatewayProxyEvent): Promise<APIGatewayProxyResult> {
   return responseAPIGatewaySuccess({
-    message: 'MySQL Common Methods Test Completed Successfully',
+    message: 'MySQL Common Methods Test Completed Successfully1',
     data: {},
   });
 }
